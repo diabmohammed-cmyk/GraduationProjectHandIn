@@ -1,0 +1,28 @@
+# Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcworkspace
+*.xcodeproj
+*.log
+
+# Visual Studio
+.vs/
+*.user
+
+# Wwise
+Plugins/Wwise/ThirdParty/
+GeneratedSoundBanks/
+Plugins/Wwise/Cache/
+
+# OS
+.DS_Store
+Thumbs.db

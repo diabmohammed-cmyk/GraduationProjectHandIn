@@ -1,0 +1,14 @@
+/Game/ShopSystem 0 2
+/Game/ShopSystem/ItemSpawnPoint 1 1
+/Game/ShopSystem/ShopPrototype/ShopSystemTesting 1 1
+/Game/ShopSystem/M_PriceSign 1 1
+/Game/ShopSystem/NPCCoffeeStore/CoffeeShopCatalog 1 1
+/Game/Fab/Shelfs/BoxShelf1 1 1
+/Game/Tests/MohammedTesting/Machines/VinylPlayer/BP_VinylPlayer 1 1
+/Game/ShopSystem/NPCCoffeeStore/BasicCoffeeBean-Placeholder 1 1
+/Game/ShopSystem/NPCCoffeeStore/CoffeeBean-Placeholder 1 1
+/Game/ShopSystem/NPCCoffeeStore/CoffeeCup-Placeholder 1 1
+/Game/ShopSystem/NPCCoffeeStore/CoffeeMachine-Placeholder 1 1
+/Game/Tests/MohammedTesting/Machines/CoffeeMachine/BP_CoffeePowder 1 1
+/Game/Tests/MohammedTesting/Machines/CoffeeGrinder/BP_PostGrindedContainer 1 1
+/Game/BlockOutMap 0 1

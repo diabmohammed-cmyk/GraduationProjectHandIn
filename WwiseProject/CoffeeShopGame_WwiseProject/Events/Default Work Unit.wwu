@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" SchemaVersion="133">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="Music" ID="{352A7B31-E153-4267-9AFF-80B7622A377D}" ShortID="1003476741">
+					<ChildrenList>
+						<Event Name="Play_MusicContainer_LunchRush" ID="{2EDC465C-A2E1-42FC-926E-608009A4D916}">
+							<ChildrenList>
+								<Action Name="" ID="{07170833-3213-4389-8654-1D8352CBCFEC}" ShortID="352576222">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music_Container_LunchRush" ID="{CE848CBE-B2C3-42D4-B553-786972B2E089}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_MusicContainer_Patience" ID="{69D7E0FB-8DA2-4525-AEBF-8A4436A8603B}">
+							<ChildrenList>
+								<Action Name="" ID="{DDE176F5-66EA-4BDF-AD28-ABE34664B5D3}" ShortID="144676371">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music_Container_Patience" ID="{C77A6209-4EF0-4EF5-A28D-1D78D4FF15F5}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_MusicContainer_Tip" ID="{AAFD3E6F-75BB-44ED-BC97-9D7D2B61594A}">
+							<ChildrenList>
+								<Action Name="" ID="{3E3F0F89-520D-48E6-9F38-8A80C1E0538E}" ShortID="614403848">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music_Container_Tip" ID="{8968AE02-EFEC-4E54-A884-D6E4958047A7}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Stop_MusicContainer_LunchRush" ID="{3682EFC9-02DE-4F77-86BB-C1D0E76816CA}">
+							<ChildrenList>
+								<Action Name="" ID="{A41DDBF5-5EB7-41C6-BB55-467F15CBE0A0}" ShortID="1014310425">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.05"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music_Container_LunchRush" ID="{CE848CBE-B2C3-42D4-B553-786972B2E089}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Stop_MusicContainer_Patience" ID="{9EFDFB9E-0A02-4090-B65B-D6B7BD15D735}">
+							<ChildrenList>
+								<Action Name="" ID="{9D6AB5DA-AE83-4276-A237-A9FFA6B45BD0}" ShortID="415318808">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.05"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music_Container_Patience" ID="{C77A6209-4EF0-4EF5-A28D-1D78D4FF15F5}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Stop_MusicContainer_Tip" ID="{0E3F9943-8C48-4658-8EF2-BB1084D3A4DF}">
+							<ChildrenList>
+								<Action Name="" ID="{33E005E1-2DC1-4FD7-9DBB-F86EF3854021}" ShortID="795878542">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.05"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music_Container_Tip" ID="{8968AE02-EFEC-4E54-A884-D6E4958047A7}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Stop_MusicContainer_Default" ID="{0070FA53-2501-4702-AACF-3BB05DAAD8BA}">
+							<ChildrenList>
+								<Action Name="" ID="{ADB39FEB-D7B7-4656-99CF-70824052A3E9}" ShortID="390371060">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music_Container_Default" ID="{2A316D53-1D6E-4179-903B-BEAA54FD8B3B}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_MusicContainer_Default" ID="{48560FD0-44CB-41DD-B034-7E10C8211E28}">
+							<ChildrenList>
+								<Action Name="" ID="{B732EA08-6B42-406B-AC50-9A79DBB810CF}" ShortID="781904758">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music_Container_Default" ID="{2A316D53-1D6E-4179-903B-BEAA54FD8B3B}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Sounds" ID="{0FCAC932-A6C5-4513-B797-55F4E3EF8FE1}" ShortID="15801084">
+					<ChildrenList>
+						<Folder Name="CoffeeMachine" ID="{08825CDB-71C0-4FCE-9C26-5C5B35F72F17}" ShortID="60887397">
+							<ChildrenList>
+								<Event Name="Stop_CoffeeMachine_Base_Loop" ID="{4483534B-1E63-4CC0-98BD-B9CC2C0C3EDE}">
+									<ChildrenList>
+										<Action Name="" ID="{86B292DF-9582-4563-9BEF-1BFD7D771753}" ShortID="878699305">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeOutCurve" Type="int16" Value="7"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="CoffeeMachine_Base_Loop" ID="{7B70BCA4-BA9F-4E4E-BBB8-3E8268F22A1D}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{1C1395B0-AF8E-4420-9935-7E0887EEA4E9}" ShortID="974714179">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="CoffeeMachine_BaseEnd" ID="{2BF76083-1CDC-4713-96E6-AC30390B9A1D}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_CoffeeMachine_Base_Loop" ID="{5A157C6B-5187-4F8B-A247-9316780B5EBC}">
+									<ChildrenList>
+										<Action Name="" ID="{DC51E299-EF54-4446-B68C-76593C0A1DAD}" ShortID="632151044">
+											<PropertyList>
+												<Property Name="FadeInCurve" Type="int16" Value="7"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="CoffeeMachine_Base_Loop" ID="{7B70BCA4-BA9F-4E4E-BBB8-3E8268F22A1D}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_CoffeeMachine_Pour_Loop" ID="{0FA0E308-FC63-49E2-A160-12208DA2E244}">
+									<ChildrenList>
+										<Action Name="" ID="{EBB3FBEA-47C5-41ED-9508-EF06D3CAD277}" ShortID="807872670">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="CoffeeMachine_Pour_Loop" ID="{1A51600D-C3C3-4751-ADE1-CEF77F1D5EF5}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_CoffeeMachine_Pour_Loop" ID="{7FFEB1D0-FDD0-4CFB-ADAB-DD1C3BC7F01F}">
+									<ChildrenList>
+										<Action Name="" ID="{470E8B92-4A25-4796-AC6E-9AB716E39F79}" ShortID="268330386">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeOutCurve" Type="int16" Value="7"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="CoffeeMachine_Pour_Loop" ID="{1A51600D-C3C3-4751-ADE1-CEF77F1D5EF5}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{EC7B8212-4CBE-440E-BAD9-C0F96886D2FF}" ShortID="672107265">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="CoffeeMachine_PourEnd" ID="{161AD864-23B3-461D-92DC-BAB8E980DA21}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_ArabicCoffee_Loop" ID="{76A92E66-DE0A-4602-9BFE-D0F0BD90C6BF}">
+									<ChildrenList>
+										<Action Name="" ID="{5A0C2781-B408-4E17-A23E-3B4A4AD23C1A}" ShortID="568162060">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_ArabicCoffee_Loop" ID="{99B0228A-21D1-4512-A263-1C4B0C9006AD}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_ArabicCoffee_Loop" ID="{CA152635-3976-48DC-A720-8F979607BF3A}">
+									<ChildrenList>
+										<Action Name="" ID="{E96128B6-54F1-4899-BC06-99741A418BAB}" ShortID="85949584">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeOutCurve" Type="int16" Value="7"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_ArabicCoffee_Loop" ID="{99B0228A-21D1-4512-A263-1C4B0C9006AD}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="TypeWriter" ID="{C71D788F-7002-4B85-A3EC-94CA3861E447}" ShortID="661163595">
+							<ChildrenList>
+								<Event Name="Play_Sound_Randomizer_TypeWriterType" ID="{A4809669-0B01-467F-AE62-2B603D4E2BC4}">
+									<ChildrenList>
+										<Action Name="" ID="{ACBCD50D-B2C0-4084-AED3-C6AEE0AF4BB5}" ShortID="459179304">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Sound_Randomizer_TypeWriterType" ID="{FCD08BA2-A059-43B4-B273-AB04D51455BD}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_Sound_TypeWriterDing" ID="{B1353011-42BB-464F-AA6B-FEA483E0A4B3}">
+									<ChildrenList>
+										<Action Name="" ID="{E601E130-7DDF-4449-A429-5444A4019B6B}" ShortID="797304286">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Sound_TypeWriterDing" ID="{4E1D39F4-50A0-412D-80C5-5F03BE7459FB}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Button" ID="{37818731-F42C-4E21-B506-A45D1A2B1E52}" ShortID="1045778084">
+							<ChildrenList>
+								<Event Name="Play_Button" ID="{96A1A788-B92F-4EC2-A3D0-505A7956A3E9}">
+									<ChildrenList>
+										<Action Name="" ID="{5CD90424-D9A8-4249-8A5A-A89DFC7A5D44}" ShortID="837425765">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Button_1" ID="{67D6EB47-595D-4B1B-B70B-FDFD4DBF0944}" WorkUnitID="{86C2B520-3DAA-45E5-8E2B-E8BCFC4B9792}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

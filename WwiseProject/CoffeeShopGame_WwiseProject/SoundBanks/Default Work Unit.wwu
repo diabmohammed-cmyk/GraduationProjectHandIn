@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{2C19391E-E3D1-49F0-A72F-38F07214B222}" SchemaVersion="133">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{2C19391E-E3D1-49F0-A72F-38F07214B222}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="Music" ID="{7B9FD074-72EB-48B7-B553-4F4EBF62F949}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Stop_MusicContainer_Patience" ID="{9EFDFB9E-0A02-4090-B65B-D6B7BD15D735}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_MusicContainer_Default" ID="{48560FD0-44CB-41DD-B034-7E10C8211E28}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_MusicContainer_LunchRush" ID="{2EDC465C-A2E1-42FC-926E-608009A4D916}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_MusicContainer_Tip" ID="{AAFD3E6F-75BB-44ED-BC97-9D7D2B61594A}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_MusicContainer_Patience" ID="{69D7E0FB-8DA2-4525-AEBF-8A4436A8603B}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ArabicCoffee_Loop" ID="{76A92E66-DE0A-4602-9BFE-D0F0BD90C6BF}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_MusicContainer_Tip" ID="{0E3F9943-8C48-4658-8EF2-BB1084D3A4DF}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_MusicContainer_Default" ID="{0070FA53-2501-4702-AACF-3BB05DAAD8BA}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_ArabicCoffee_Loop" ID="{CA152635-3976-48DC-A720-8F979607BF3A}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_MusicContainer_LunchRush" ID="{3682EFC9-02DE-4F77-86BB-C1D0E76816CA}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+				<SoundBank Name="Sfx" ID="{FB3877AF-C908-446F-9F68-32B58F2E44CB}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Play_Sound_TypeWriterDing" ID="{B1353011-42BB-464F-AA6B-FEA483E0A4B3}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Sound_Randomizer_TypeWriterType" ID="{A4809669-0B01-467F-AE62-2B603D4E2BC4}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_CoffeeMachine_Pour_Loop" ID="{0FA0E308-FC63-49E2-A160-12208DA2E244}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_CoffeeMachine_Base_Loop" ID="{4483534B-1E63-4CC0-98BD-B9CC2C0C3EDE}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_CoffeeMachine_Pour_Loop" ID="{7FFEB1D0-FDD0-4CFB-ADAB-DD1C3BC7F01F}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Button" ID="{96A1A788-B92F-4EC2-A3D0-505A7956A3E9}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_CoffeeMachine_Base_Loop" ID="{5A157C6B-5187-4F8B-A247-9316780B5EBC}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

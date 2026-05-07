@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{E968D5A1-A85C-4A42-A370-ADD14F5BCBB7}" SchemaVersion="133">
+	<SoundcasterSessions>
+		<WorkUnit Name="Default Work Unit" ID="{E968D5A1-A85C-4A42-A370-ADD14F5BCBB7}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="SoundTesting" ID="{9F258045-9B95-435F-8E92-8A5D7E3DD819}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_CoffeeMachine_Base_Loop" ID="{5A157C6B-5187-4F8B-A247-9316780B5EBC}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_CoffeeMachine_Pour_Loop" ID="{0FA0E308-FC63-49E2-A160-12208DA2E244}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_CoffeeMachine_Base_Loop" ID="{4483534B-1E63-4CC0-98BD-B9CC2C0C3EDE}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_CoffeeMachine_Pour_Loop" ID="{7FFEB1D0-FDD0-4CFB-ADAB-DD1C3BC7F01F}" WorkUnitID="{2BDE60F3-FA4C-4E9F-B23E-46FA502C7C71}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+					</ModuleList>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundcasterSessions>
+</WwiseDocument>

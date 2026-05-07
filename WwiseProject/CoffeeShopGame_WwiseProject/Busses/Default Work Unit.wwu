@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{BDF3EF87-EDC4-440A-B51F-885067DFC0C2}" SchemaVersion="133">
+	<Busses>
+		<WorkUnit Name="Default Work Unit" ID="{BDF3EF87-EDC4-440A-B51F-885067DFC0C2}" PersistMode="Standalone">
+			<ChildrenList>
+				<Bus Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
+					<PropertyList>
+						<Property Name="BusVolume" Type="Real64">
+							<ValueList>
+								<Value>4</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{E0FFCC28-FD95-412C-A3AA-442C8C407870}" WorkUnitID="{E8823938-0132-4A98-9B28-FFADC6479646}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="Music" ID="{44DA6664-1E45-417E-ADFA-609CA5204C1D}">
+							<PropertyList>
+								<Property Name="BusVolume" Type="Real64">
+									<ValueList>
+										<Value>-7</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Bus Name="Music_Gameplay" ID="{6BBFF4A3-51AA-449A-8EB1-85FE36A1BE46}"/>
+								<Bus Name="Music_Cutscene" ID="{C0DB0F17-AD29-468C-9C21-221192B7F6FA}"/>
+								<Bus Name="Music_Vinyls" ID="{350013D6-D697-404E-8A34-5C50BF895E7B}">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="EnableAttenuation" Type="bool" Value="False"/>
+									</PropertyList>
+									<PositioningInfo>
+										<Panner Name="" ID="{74EC4DD6-29F5-4405-A735-1F7CBB7D0680}"/>
+									</PositioningInfo>
+								</Bus>
+							</ChildrenList>
+						</Bus>
+						<Bus Name="Sfx" ID="{0746A3A2-CAA2-4567-9233-6B8094D65D83}">
+							<ChildrenList>
+								<Bus Name="Machines" ID="{EF953FFA-3448-4762-A7F6-8D88B560973C}">
+									<PropertyList>
+										<Property Name="BusVolume" Type="Real64">
+											<ValueList>
+												<Value>-23</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+								</Bus>
+								<Bus Name="Type" ID="{7F43443C-1F6A-4D1C-B15F-64EC0B45DD8F}">
+									<PropertyList>
+										<Property Name="BusVolume" Type="Real64">
+											<ValueList>
+												<Value>-18</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+								</Bus>
+							</ChildrenList>
+						</Bus>
+					</ChildrenList>
+				</Bus>
+			</ChildrenList>
+		</WorkUnit>
+	</Busses>
+</WwiseDocument>

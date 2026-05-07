@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{793AD3D9-C356-44CC-8B9B-9BCBD1B4A8DA}" SchemaVersion="133">
+	<States>
+		<WorkUnit Name="Default Work Unit" ID="{793AD3D9-C356-44CC-8B9B-9BCBD1B4A8DA}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="New_State_Group" ID="{4FBE707E-1584-410F-9285-40348E01C262}">
+					<ChildrenList>
+						<State Name="None" ID="{D7E9D75E-48FC-48F9-8326-16B64B732EBE}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</States>
+</WwiseDocument>
